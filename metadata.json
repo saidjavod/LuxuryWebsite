@@ -1,0 +1,6 @@
+{
+  "name": "FIXTOFCE Luxury Real Estate",
+  "description": "An ultra-luxurious, modern, and highly interactive premium real estate portfolio and concierge platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
