@@ -1,4 +1,8 @@
 import { Property } from "./types";
+import villaShowcase1 from "./assets/images/villa_showcase_1_1783198489721.jpg";
+import villaShowcase2 from "./assets/images/villa_showcase_2_1783198507953.jpg";
+import villaHero from "./assets/images/villa_hero_1783198466168.jpg";
+import villaFeature from "./assets/images/villa_feature_1783198523478.jpg";
 
 export const PROPERTIES: Property[] = [
   {
@@ -9,7 +13,7 @@ export const PROPERTIES: Property[] = [
     price: "$18,500,000",
     priceNumeric: 18500000,
     location: "Positano, Amalfi Coast",
-    imageUrl: "/src/assets/images/villa_showcase_1_1783198489721.jpg",
+    imageUrl: villaShowcase1,
     specs: {
       location: "Positano, Amalfi Coast",
       size: "8,450 sq ft",
@@ -36,7 +40,7 @@ export const PROPERTIES: Property[] = [
     price: "$24,200,000",
     priceNumeric: 24200000,
     location: "Malibu, California",
-    imageUrl: "/src/assets/images/villa_showcase_2_1783198507953.jpg",
+    imageUrl: villaShowcase2,
     specs: {
       location: "Malibu, California",
       size: "11,200 sq ft",
@@ -57,8 +61,8 @@ export const PROPERTIES: Property[] = [
   }
 ];
 
-export const HERO_IMAGE = "/src/assets/images/villa_hero_1783198466168.jpg";
-export const FEATURE_IMAGE = "/src/assets/images/villa_feature_1783198523478.jpg";
+export const HERO_IMAGE = villaHero;
+export const FEATURE_IMAGE = villaFeature;
 
 export const EXCLUSIVE_BENEFITS = [
   {
